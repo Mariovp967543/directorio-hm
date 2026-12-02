@@ -18267,7 +18267,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niño (15+)| Adulto | Adulto mayor",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.) La doctpra tambien realiza Oligocheck  el precio por pasar el Oligocheck es de 35,000 adicional a la consulta de 45 min. (se agenda en el mismo tiempo de la consulta.) que es Oligocheck Un análisis no invasivo basado en espectrofotometría que mide en segundos minerales, vitaminas, oligoelementos, metales pesados y estrés oxidativo desde la palma de la mano, ofreciendo un informe nutricional y celular inmediato",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.) La doctpra tambien realiza Oligocheck  el precio por pasar el Oligocheck es de 35,000 adicional a la consulta de 45 min. (se agenda en el mismo tiempo de la consulta.) que es Oligocheck Un análisis no invasivo basado en espectrofotometría que mide en segundos minerales, vitaminas, oligoelementos, metales pesados y estrés oxidativo desde la palma de la mano, ofreciendo un informe nutricional y celular inmediato. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -18297,7 +18297,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -18327,7 +18327,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -18357,7 +18357,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos |Adultos Mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -18387,7 +18387,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -18417,7 +18417,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -18447,7 +18447,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -18477,7 +18477,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -18507,7 +18507,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -18537,7 +18537,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -18597,7 +18597,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos |Adultos Mayores | Mujeres embarazadas",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -18687,7 +18687,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Nutrición Deportiva",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART",
+      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSport | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -18717,7 +18717,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Nutrición Deportiva",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART",
+      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSport | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -18747,7 +18747,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, niños, adultos y adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -18777,7 +18777,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños,adolescente adultos, adultos mayores y mujeres embarazadas",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -18807,7 +18807,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos |Adultos Mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -18837,7 +18837,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, niños, adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -18867,7 +18867,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos |Adultos Mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -18927,7 +18927,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -18957,7 +18957,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños,adolescente adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -18987,7 +18987,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19017,7 +19017,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -19047,7 +19047,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos |Adultos Mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19077,7 +19077,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos |Adultos Mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19107,7 +19107,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños,adolescente adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -19197,7 +19197,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos |Adultos Mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.).NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19227,7 +19227,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niño | Adulto | Adulto mayor",
       "Tiempo de Consulta": "45",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19257,7 +19257,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19287,7 +19287,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, niños, adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19317,7 +19317,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños,adolescente adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -19347,7 +19347,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños,adolescente adultos, adultos mayores y mujeres embarazadas",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -19377,7 +19377,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -19407,7 +19407,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -19437,7 +19437,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART",
+      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSport | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -19467,7 +19467,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, niños, adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19497,7 +19497,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, niños, adultos y adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19527,7 +19527,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, niños, adultos y adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19557,7 +19557,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños (15+)| Adultos | Adultos Mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19587,7 +19587,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niño (15+)| Adulto | Adulto mayor",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.) L adoctpra tambien realiza Oligocheck (se agenda en el mismo tiempo de la consulta.) que es Oligocheck Un análisis no invasivo basado en espectrofotometría que mide en segundos minerales, vitaminas, oligoelementos, metales pesados y estrés oxidativo desde la palma de la mano, ofreciendo un informe nutricional y celular inmediato",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.) L adoctpra tambien realiza Oligocheck (se agenda en el mismo tiempo de la consulta.) que es Oligocheck Un análisis no invasivo basado en espectrofotometría que mide en segundos minerales, vitaminas, oligoelementos, metales pesados y estrés oxidativo desde la palma de la mano, ofreciendo un informe nutricional y celular inmediato. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -19617,7 +19617,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, Niños, Adolecentes Adultos y Adultos Mayores .",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19647,7 +19647,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -19677,7 +19677,7 @@ var DM_DATA = {
       "Enfoque De Atención": "+ 5 años hasta los 100 años",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19737,7 +19737,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19827,7 +19827,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSmart | Palig | INS | RedBridge | Mapfre | BMI | Adisa | Mediprocesos | ASSA"
     },
     {
@@ -19857,7 +19857,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART",
+      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSport | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -19887,7 +19887,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños, Adolecentes Adultos y Adultos Mayores y Mujer Embarazadas.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -19917,7 +19917,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos | Adultos mayores | Mujeres embaradas",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART",
+      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSport | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -20007,7 +20007,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños, Adolecentes Adultos y Adultos Mayores y Mujer Embarazadas.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "15",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -20037,7 +20037,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "",
+      "Comentario": "NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": ""
     },
     {
@@ -20067,7 +20067,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, niños, adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -20097,7 +20097,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos | Adultos mayores | Mujeres embaradas",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART",
+      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSport | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -20127,7 +20127,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niño (15+)| Adulto | Adulto mayor",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "",
-      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART",
+      "Comentario": "VER EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO |  NO ACEPTA MEDISMART. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "MediSport | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASS | Mediprocesos | Adisa"
     },
     {
@@ -20157,7 +20157,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, niños, adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -20187,7 +20187,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes, niños, adultos y adultos mayores.",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -20217,7 +20217,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños | Adolescentes | Adultos |Adultos Mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -20307,7 +20307,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Bebes | Niños | Adolescentes | Adultos | Adultos mayores",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -20337,7 +20337,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Adultos Mayores, Adolescentes, Niños, Adultos, Bebes (6 meses a 80 años)",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -20367,7 +20367,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Adultos Mayores, Adolescentes, Niños, Adultos, Bebes (6 meses a 80 años)",
       "Tiempo de Consulta": "Cita primera vez 45 min | Seguimientos 30 min |",
       "Tiempo De Espera": "10",
-      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.)",
+      "Comentario": "Pacientes con mas de 6 meses sin asistir se tomara cuenta como por primera vez. (Precios principales = consulta NUEVA. Seguimiento ver Procedimientos.). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -33417,7 +33417,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Niños, Adolescentes, Adultos y Adultos Mayores",
       "Tiempo de Consulta": "60",
       "Tiempo De Espera": "10",
-      "Comentario": "TODOS LOS SEGUROS POR REEMBOLSOS | Procedimiento que realiza: Terapia individual, Regulación emocional, Estrés, Ansiedad, Síntomas depresivos, Fortalecimiento de la autoestima, Procesos de cambio, Comunicación asertiva, Desarrollo de habilidades sociales, Caja de Arena, Arte Terapia, Psicooncología, Apoyo al cuidador principal, Preparación para el retorno a la vida cotidiana, Recaídas, Acompañamiento emocional desde el diagnóstico, Identificación y expresión de emciones en niños, Adaptación a enfermedades en niños, Duelo, Ansiedad escolar, Psicoeducación familiar, Estimulación cognitiva en adultos mayores, Prevención del aislamiento social, Duelo anticipado, Duelo por pérdida de capacidades, Calidad de vida",
+      "Comentario": "TODOS LOS SEGUROS POR REEMBOLSOS | Procedimiento que realiza: Terapia individual, Regulación emocional, Estrés, Ansiedad, Síntomas depresivos, Fortalecimiento de la autoestima, Procesos de cambio, Comunicación asertiva, Desarrollo de habilidades sociales, Caja de Arena, Arte Terapia, Psicooncología, Apoyo al cuidador principal, Preparación para el retorno a la vida cotidiana, Recaídas, Acompañamiento emocional desde el diagnóstico, Identificación y expresión de emciones en niños, Adaptación a enfermedades en niños, Duelo, Ansiedad escolar, Psicoeducación familiar, Estimulación cognitiva en adultos mayores, Prevención del aislamiento social, Duelo anticipado, Duelo por pérdida de capacidades, Calidad de vida.",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     },
     {
@@ -33447,7 +33447,7 @@ var DM_DATA = {
       "Enfoque De Atención": "Adulto y Adulto Mayor",
       "Tiempo de Consulta": "60",
       "Tiempo De Espera": "10",
-      "Comentario": "60 min de consulta individual. Y 90 Min Familia y Pareja Procedimientos realizados:\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nTerapia de pareja\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nApoyo en duelo \r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nAcompañamiento emocional \r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nConsulta general\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nTrastornos de ansiedad\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nDepresión\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\n Atención psicológica individual\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nTrastornos de la personalidad\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nConsejería para padres en la crianza de los hijos\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nPsicología clínica\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nTerapia de familia\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nFobias\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nTrastornos de la conducta alimentaria \r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nDisciplina Positiva \r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nConstrucción de Autoestima e Inteligencia emocional \r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nDependencia Emocional\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nDesarrollo de Habilidades Sociales\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nIdeación suicida\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nTrastornos relacionados con traumas\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nAutorregulación emocional\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nTratamiento de TOC\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nPsicología Infantil\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nPsicoterapia para adolescentes.\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\n\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\nIdiomas: Español (Nativo) e inglés (avanzado/C1)",
+      "Comentario": "60 min de consulta individual. Y 90 Min Familia y Pareja Procedimientos realizados.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTerapia de pareja\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nApoyo en duelo \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAcompañamiento emocional \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nConsulta general\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTrastornos de ansiedad\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDepresión\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n Atención psicológica individual\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTrastornos de la personalidad\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nConsejería para padres en la crianza de los hijos\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPsicología clínica\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTerapia de familia\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nFobias\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTrastornos de la conducta alimentaria \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDisciplina Positiva \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nConstrucción de Autoestima e Inteligencia emocional \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDependencia Emocional\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDesarrollo de Habilidades Sociales\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIdeación suicida\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTrastornos relacionados con traumas\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAutorregulación emocional\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTratamiento de TOC\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPsicología Infantil\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPsicoterapia para adolescentes.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIdiomas: Español (Nativo) e inglés (avanzado/C1)",
       "Seguros_Todos": "Medismart | Palig | INS | RedBridge | Mapfre | BlueCross | BMI | ASSA | Mediprocesos | Adisa"
     }
   ],
@@ -67950,7 +67950,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 11am a 7pm, Martes 10am a 7pm, Jueves 10am a 7pm o 11am a 7pm, Viernes 7am a 3pm y Sábado 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez.NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1713-14",
@@ -68040,7 +68040,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 7am a 1pm Miercoles 7am a 7pm, Viernes 1pm a 7pm o 3pm a 7pm y Sábado de por medio 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 7am a 1pm Miercoles 7am a 7pm, Viernes 1pm a 7pm o 3pm a 7pm y Sábado de por medio 8am a 4pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 7am a 1pm Miercoles 7am a 7pm, Viernes 1pm a 7pm o 3pm a 7pm y Sábado de por medio 8am a 4pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3630-25",
@@ -68070,7 +68070,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes de por medio 9am a 7pm y Sábado de por medio 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes de por medio 9am a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes de por medio 9am a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "694-10",
@@ -68085,7 +68085,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes de por medio 9am a 7pm y Sábado de por medio 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes de por medio 9am a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes de por medio 9am a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "516-10",
@@ -68100,7 +68100,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 9am a 7pm, Martes 8am a 6pm, Miércoles 9am a 7pm, Jueves 9am a 7pm, Viernes 8am a 6pm, Sábado de por medio 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes de por medio 9am a 7pm, Martes 8am a 6pm, Miércoles 9am a 7pm, Jueves 9am a 7pm, Viernes 8am a 6pm, Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes de por medio 9am a 7pm, Martes 8am a 6pm, Miércoles 9am a 7pm, Jueves 9am a 7pm, Viernes 8am a 6pm, Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "516-10",
@@ -68115,7 +68115,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 9am a 7pm, Martes 8am a 6pm, Miércoles 9am a 7pm, Jueves 9am a 7pm, Viernes 8am a 6pm, Sábado de por medio 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes de por medio 9am a 7pm, Martes 8am a 6pm, Miércoles 9am a 7pm, Jueves 9am a 7pm, Viernes 8am a 6pm, Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes de por medio 9am a 7pm, Martes 8am a 6pm, Miércoles 9am a 7pm, Jueves 9am a 7pm, Viernes 8am a 6pm, Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "MED451",
@@ -68145,7 +68145,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes y Jueves 9am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1441-13",
@@ -68160,7 +68160,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes y Jueves 9am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1513-13",
@@ -68175,7 +68175,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes 9am a 7pm, Jueves 9am a 7pm, Miercoles de por medio 2pm a 6pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1513-13",
@@ -68190,7 +68190,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes 9am a 7pm, Jueves 9am a 7pm, Miercoles de por medio 2pm a 6pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3462-24",
@@ -68205,7 +68205,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 9am a 7pm, Miercoles 8am a 12:30md, Viernes 7am a 4pm y Sábado 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3462-24",
@@ -68220,7 +68220,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 9am a 7pm, Miercoles 8am a 12:30md, Viernes 7am a 4pm y Sábado 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3225-22",
@@ -68235,7 +68235,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes 1pm a 7pm Miércoles 9am a 7pm, Viernes 1pm a 7pm y Sábado 8am a 3pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3225-22",
@@ -68250,7 +68250,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes 1pm a 7pm Miércoles 9am a 7pm, Viernes 1pm a 7pm y Sábado 8am a 3pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min"
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "572-10",
@@ -68265,7 +68265,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes 7am a 12:30md",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "572-10",
@@ -68280,7 +68280,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes 7am a 12:30md",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2069-15",
@@ -68295,7 +68295,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes de 9am a 1pm o 9am a 3:10pm y Sábado de por medio 7am a 1:10pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes de 9am a 1pm o 9am a 3:10pm y Sábado de por medio 8am a 2:10pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes de 9am a 1pm o 9am a 3:10pm y Sábado de por medio 8am a 2:10pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2069-15",
@@ -68310,7 +68310,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes de 9am a 1pm o 9am a 3:10pm y Sábado de por medio 7am a 1:10pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Martes de 9am a 1pm o 9am a 3:10pm y Sábado de por medio 8am a 2:10pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Martes de 9am a 1pm o 9am a 3:10pm y Sábado de por medio 8am a 2:10pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3405-24",
@@ -68325,7 +68325,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes 9am a 6pm, Miercoles 10am a 7pm, Jueves 10am a 7pm, Viernes 1pm a 6pm, Sábado de por medio 9am a 3 pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes y Miercoles 9am a 7pm, Jueves 8am a 7pm, Viernes 1pm a 7pm, Sábado 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes y Miercoles 9am a 7pm, Jueves 8am a 7pm, Viernes 1pm a 7pm, Sábado 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3405-24",
@@ -68340,7 +68340,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes 9am a 6pm, Miercoles 10am a 7pm, Jueves 10am a 7pm, Viernes 1pm a 6pm, Sábado de por medio 9am a 3 pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Martes y Miercoles 9am a 7pm, Jueves 8am a 7pm, Viernes 1pm a 7pm, Sábado 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Martes y Miercoles 9am a 7pm, Jueves 8am a 7pm, Viernes 1pm a 7pm, Sábado 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3272-23",
@@ -68355,7 +68355,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 1pm a 7pm, Martes 2pm a 7pm y Sábado 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 1pm a 7pm, Martes 2pm a 7pm y Sábado 8am a 4pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 1pm a 7pm, Martes 2pm a 7pm y Sábado 8am a 4pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3272-23",
@@ -68370,7 +68370,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 1pm a 7pm, Martes 2pm a 7pm y Sábado 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes 1pm a 7pm, Martes 2pm a 7pm y Sábado 8am a 4pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes 1pm a 7pm, Martes 2pm a 7pm y Sábado 8am a 4pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2492-18",
@@ -68385,7 +68385,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 9am a 7pm, Jueves 7am a 3pm, Viernes 8am a 6pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 9am a 7pm, Jueves 7am a 3pm, Viernes 8am a 6pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 9am a 7pm, Jueves 7am a 3pm, Viernes 8am a 6pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2492-18",
@@ -68400,7 +68400,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 9am a 7pm, Jueves 7am a 3pm, Viernes 8am a 6pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes 9am a 7pm, Jueves 7am a 3pm, Viernes 8am a 6pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes 9am a 7pm, Jueves 7am a 3pm, Viernes 8am a 6pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "10007",
@@ -68445,7 +68445,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 8am a 12:30am Miercoles 1:15pm a 7:15pm y Jueves 3:15pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miércoles 1pm a 7pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miércoles 1pm a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3556-25",
@@ -68460,7 +68460,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 8am a 12:30am Miercoles 1:15pm a 7:15pm y Jueves 3:15pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Miércoles 1pm a 7pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Miércoles 1pm a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3000-23",
@@ -68475,7 +68475,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Miercoles 3pm a 8pm de por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miércoles y Viernes 7am a 1pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miércoles y Viernes 7am a 1pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3000-23",
@@ -68490,7 +68490,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Miercoles 3pm a 8pm de por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miércoles y Viernes 7am a 1pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miércoles y Viernes 7am a 1pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1296-12",
@@ -68520,7 +68520,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes 8:30am a 7pm, Miércoles 7:30am a 12:30md, Jueves 8:30am a 5pm y Sábado de por medio 9am a 12:30md",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2507-28",
@@ -68535,7 +68535,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes 8:30am a 7pm, Miércoles 7:30am a 12:30md, Jueves 8:30am a 5pm y Sábado de por medio 9am a 12:30md",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3443-24",
@@ -68550,7 +68550,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Viernes 7am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3443-24",
@@ -68565,7 +68565,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Viernes 7am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3487-24",
@@ -68580,7 +68580,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes y Miercoles 9am a 7pm / Viernes 7am a 1pm / Sábado de por medio 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes y Miercoles 9am a 7pm / Viernes 7am a 1pm / Sábado de por medio 8am a 4pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes y Miercoles 9am a 7pm / Viernes 7am a 1pm / Sábado de por medio 8am a 4pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3487-24",
@@ -68595,7 +68595,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes y Miercoles 9am a 7pm / Viernes 7am a 1pm / Sábado de por medio 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes y Miercoles 9am a 7pm / Viernes 7am a 1pm / Sábado de por medio 8am a 4pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes y Miercoles 9am a 7pm / Viernes 7am a 1pm / Sábado de por medio 8am a 4pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2667-19",
@@ -68610,7 +68610,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Domingos de por medio 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes 9am a 7pm /Jueves 8am a 7pm / Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes 9am a 7pm /Jueves 8am a 7pm / Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2667-19",
@@ -68625,7 +68625,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Domingos de por medio 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Martes 9am a 7pm /Jueves 8am a 7pm / Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Martes 9am a 7pm /Jueves 8am a 7pm / Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3582-25",
@@ -68640,7 +68640,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 3pm a 7pm, Jueves 3pm a 7pm, Viernes 9am a 7pm y Sábado de por medio 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3582-25",
@@ -68655,7 +68655,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 3pm a 7pm, Jueves 3pm a 7pm, Viernes 9am a 7pm y Sábado de por medio 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3443-24",
@@ -68670,7 +68670,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes y Jueves 8am a 2pm, Martes 9am a 7pm, Miercoles 7am a 1pm y Sábados de por medio 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes y Jueves 8am a 2pm, Martes 9am a 7pm, Miercoles 7am a 1pm y Sábados de por medio 8am a 4pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes y Jueves 8am a 2pm, Martes 9am a 7pm, Miercoles 7am a 1pm y Sábados de por medio 8am a 4pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3443-24",
@@ -68685,7 +68685,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes y Jueves 8am a 2pm, Martes 9am a 7pm, Miercoles 7am a 1pm y Sábados de por medio 8am a 4pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes y Jueves 8am a 2pm, Martes 9am a 7pm, Miercoles 7am a 1pm y Sábados de por medio 8am a 4pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes y Jueves 8am a 2pm, Martes 9am a 7pm, Miercoles 7am a 1pm y Sábados de por medio 8am a 4pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3462-24",
@@ -68700,7 +68700,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Miercoles 2:30pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miercoles 9am a 7pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miercoles 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3462-24",
@@ -68715,7 +68715,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Miercoles 2:30pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Miercoles 9am a 7pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Miercoles 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "414-10",
@@ -68730,7 +68730,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes y Jueves 9am a 7pm y Sábado 7:30am a 5pm de por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes a 8am a 6pm, Martes 9am a 7pm, Miercoles de por medio 8am a 12md , Jueves 9am a 7pm y Sábado de por medio 7:30 am a 3pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes a 8am a 6pm, Martes 9am a 7pm, Miercoles de por medio 8am a 12md , Jueves 9am a 7pm y Sábado de por medio 7:30 am a 3pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "414-10",
@@ -68745,7 +68745,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes y Jueves 9am a 7pm y Sábado 7:30am a 5pm de por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes a 8am a 6pm, Martes 9am a 7pm, Miercoles de por medio 8am a 12md , Jueves 9am a 7pm y Sábado de por medio 7:30 am a 3pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes a 8am a 6pm, Martes 9am a 7pm, Miercoles de por medio 8am a 12md , Jueves 9am a 7pm y Sábado de por medio 7:30 am a 3pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3615-25",
@@ -68760,7 +68760,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Miercoles 8am a 1pm y Viernes 9am a 7pm y Sábado 8am a 1pm por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Viernes de 9am a 7pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Viernes de 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3615-25",
@@ -68775,7 +68775,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Miercoles 8am a 1pm y Viernes 9am a 7pm y Sábado 8am a 1pm por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Viernes de 9am a 7pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Viernes de 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "CPN24710",
@@ -68820,7 +68820,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 8am a 1pm, Martes 8am a 5 pm, Miercoles 8am a 5pm, Jueves 8am a 1pm, Viernes 8am a 1pm - 2pm a 7pm, Sábado 8am a 5pm  y Domingo 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Martes de 8am a 7pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Martes de 8am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2413-17",
@@ -68835,7 +68835,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 8am a 1pm, Martes 8am a 5 pm, Miercoles 8am a 5pm, Jueves 8am a 1pm, Viernes 8am a 1pm - 2pm a 7pm, Sábado 8am a 5pm  y Domingo 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Martes de 8am a 7pm"
+      "Comentarios": "Seguimiento 30 min. Martes de 8am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1729-14",
@@ -68850,7 +68850,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 1:15pm a 7pm, Martes 9am a 7pm, Miercoles 1pm a 7pm, Jueves 8am a 7pm, Viernes 1pm a 7pm y Sabado de por medio 8am a 3pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1729-14",
@@ -68865,7 +68865,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 1:15pm a 7pm, Martes 9am a 7pm, Miercoles 1pm a 7pm, Jueves 8am a 7pm, Viernes 1pm a 7pm y Sabado de por medio 8am a 3pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3272-23",
@@ -68880,7 +68880,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Miercoles 9am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miercoles 9am a 7pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miercoles 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3272-23",
@@ -68895,7 +68895,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Miercoles 9am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Miercoles 9am a 7pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Miercoles 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2972-20",
@@ -68910,7 +68910,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes 4 pm a 7 pm y Viernes de por medio 4 pm a 7 pm y Sábado de por medio 8am a 3pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes 4 pm a 7 pm y Viernes de por medio 4 pm a 7 pm y Sábado de por medio 8am a 3pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes 4 pm a 7 pm y Viernes de por medio 4 pm a 7 pm y Sábado de por medio 8am a 3pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2972-20",
@@ -68925,7 +68925,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes 4 pm a 7 pm y Viernes de por medio 4 pm a 7 pm y Sábado de por medio 8am a 3pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Martes 4 pm a 7 pm y Viernes de por medio 4 pm a 7 pm y Sábado de por medio 8am a 3pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Martes 4 pm a 7 pm y Viernes de por medio 4 pm a 7 pm y Sábado de por medio 8am a 3pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3643-25",
@@ -68940,7 +68940,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Miercoles 9am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miercoles 9am a 7pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miercoles 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3643-25",
@@ -68955,7 +68955,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Miercoles 9am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Miercoles 9am a 7pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Miercoles 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3272-23",
@@ -68970,7 +68970,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Jueves y Viernes 8am- 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Jueves y Viernes 8am- 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Jueves y Viernes 8am- 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3272-23",
@@ -68985,7 +68985,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Jueves y Viernes 8am- 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Jueves y Viernes 8am- 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Jueves y Viernes 8am- 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2082-16",
@@ -69000,7 +69000,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes de 9am- 7pm o 1pm 7pm, Jueves 2pm-7pm y Sábado de por medio 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes de 9am- 7pm o 1pm 7pm, Jueves 2pm-7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes de 9am- 7pm o 1pm 7pm, Jueves 2pm-7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2082-16",
@@ -69015,7 +69015,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes de 9am- 7pm o 1pm 7pm, Jueves 2pm-7pm y Sábado de por medio 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Martes de 9am- 7pm o 1pm 7pm, Jueves 2pm-7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Martes de 9am- 7pm o 1pm 7pm, Jueves 2pm-7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2882-20",
@@ -69030,7 +69030,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes de por medio 8am a 12 pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes de por medio 8am a 12 pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes de por medio 8am a 12 pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2882-20",
@@ -69045,7 +69045,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes de por medio 8am a 12 pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Martes de por medio 8am a 12 pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Martes de por medio 8am a 12 pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2667-19",
@@ -69060,7 +69060,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 2pm a 6pm, Miércoles 9am a 7pm y Viernes 2pm a 6pm y Sábado 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 2pm a 6pm, Miércoles 9am a 7pm y Viernes 2pm a 6pm y Sábado 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 2pm a 6pm, Miércoles 9am a 7pm y Viernes 2pm a 6pm y Sábado 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2667-19",
@@ -69075,7 +69075,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 2pm a 6pm, Miércoles 9am a 7pm y Viernes 2pm a 6pm y Sábado 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes 2pm a 6pm, Miércoles 9am a 7pm y Viernes 2pm a 6pm y Sábado 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes 2pm a 6pm, Miércoles 9am a 7pm y Viernes 2pm a 6pm y Sábado 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3643-25",
@@ -69090,7 +69090,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 9am a 6pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 9am a 6pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes 9am a 6pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3643-25",
@@ -69105,7 +69105,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 9am a 6pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes 9am a 6pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes 9am a 6pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3561-25",
@@ -69210,7 +69210,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Lunes 9am a 1pm y Miercoles 9am a 1pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos)."
+      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1598-14",
@@ -69225,7 +69225,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Lunes 9am a 1pm y Miercoles 9am a 1pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2379-17",
@@ -71415,7 +71415,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes 8am a 7pm y Viernes 8am a 5pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1441-13",
@@ -71430,7 +71430,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes 8am a 7pm y Viernes 8am a 5pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3721-25",
@@ -71445,7 +71445,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 8am a 7pm, Viernes 1pm a 5pm y Sábado 11am a 2 pm (de por medio)",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3721-25",
@@ -71460,7 +71460,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 8am a 7pm, Viernes 1pm a 5pm y Sábado 11am a 2 pm (de por medio)",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1403-13",
@@ -71475,7 +71475,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes, Jueves y Viernes 9am a 7pm, Sábado 8am a 3pm (de por medio)",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1403-13",
@@ -71490,7 +71490,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes, Jueves y Viernes 9am a 7pm, Sábado 8am a 3pm (de por medio)",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3290-23",
@@ -71505,7 +71505,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes, Jueves y Viernes 9am 7pm / Martes 1pm a 7pm / Jueves 9am 7pm / Viernes 11am a 7pm / Sábado 8am a 3pm (de por medio)",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3290-23",
@@ -71520,7 +71520,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes, Jueves y Viernes 9am 7pm / Martes 1pm a 7pm / Jueves 9am 7pm / Viernes 11am a 7pm / Sábado 8am a 3pm (de por medio)",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3000-23",
@@ -71535,7 +71535,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Sábado 9am a 5 pm (de por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3000-23",
@@ -71550,7 +71550,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Sábado 9am a 5 pm (de por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Lunes, Miercoles, Jueves y Viernes 4pm a 7pm y Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1598-14",
@@ -71565,7 +71565,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Lunes 9am a 1pm y Miercoles 9am a 1pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1403-13",
@@ -71580,7 +71580,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Lunes a 1pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos)."
+      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1403-13",
@@ -71595,7 +71595,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Lunes a 1pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1403-13",
@@ -71610,7 +71610,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Lunes a 1pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3148-22",
@@ -71625,7 +71625,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Sábado de por medio 8am a 3pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos)."
+      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3148-22",
@@ -71640,7 +71640,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Sábado de por medio 8am a 3pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3148-22",
@@ -71655,7 +71655,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Sábado de por medio 8am a 3pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3556-25",
@@ -71670,7 +71670,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Viernes 10am a 6pm y Sábados de por medio 8am a 5pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos)."
+      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3556-25",
@@ -71685,7 +71685,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Viernes 10am a 6pm y Sábados de por medio 8am a 5pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "572-10",
@@ -71700,7 +71700,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 8am a 12md",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miercoles 9am a 7pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Miercoles 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "572-10",
@@ -71715,7 +71715,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 8am a 12md",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Miercoles 9am a 7pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Miercoles 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3225-22",
@@ -71730,7 +71730,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 1pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Viernes de 9am a 7pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Viernes de 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3225-22",
@@ -71745,7 +71745,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 1pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Viernes de 9am a 7pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Viernes de 9am a 7pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2069-15",
@@ -71760,7 +71760,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Miercoles 9 am a 6:15 pm y Jueves 1pm a 6:15pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2069-15",
@@ -71775,7 +71775,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Miercoles 9 am a 6:15 pm y Jueves 1pm a 6:15pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3290-23",
@@ -71790,7 +71790,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes a 9am a 7pm, Viernes 1pm a 7pm y Sábado 8 am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3290-23",
@@ -71805,7 +71805,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes a 9am a 7pm, Viernes 1pm a 7pm y Sábado 8 am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2069-15",
@@ -71820,7 +71820,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Miercoles 9 am a 6:15 pm y Jueves 1pm a 6:15pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2069-15",
@@ -71835,7 +71835,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Miercoles 9 am a 6:15 pm y Jueves 1pm a 6:15pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "MED4683",
@@ -77505,7 +77505,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes 4-7pm,  miercoles y viernes de 7am a 1pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes 4-7pm,  miercoles y viernes de 7am a 1pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes 4-7pm,  miercoles y viernes de 7am a 1pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "399-10",
@@ -77520,7 +77520,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes 4-7pm,  miercoles y viernes de 7am a 1pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Martes 4-7pm,  miercoles y viernes de 7am a 1pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Martes 4-7pm,  miercoles y viernes de 7am a 1pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "MED13205",
@@ -77625,7 +77625,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Martes 2pm a 8pm y Miercoles 8am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes 9am a 7pm /Jueves 8am a 7pm / Sábado de por medio 8am a 2pm"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. Horario: Martes 9am a 7pm /Jueves 8am a 7pm / Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "2492-18",
@@ -77640,7 +77640,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Martes 2pm a 8pm y Miercoles 8am a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min. Horario: Martes 9am a 7pm /Jueves 8am a 7pm / Sábado de por medio 8am a 2pm"
+      "Comentarios": "Seguimiento 30 min. Horario: Martes 9am a 7pm /Jueves 8am a 7pm / Sábado de por medio 8am a 2pm. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3556-25",
@@ -77655,7 +77655,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Viernes 10am a 6pm y Sábados de por medio 8am a 5pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1441-13",
@@ -77670,7 +77670,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Miercoles 7:30am a 4:30pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos)."
+      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1441-13",
@@ -77685,7 +77685,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Miercoles 7:30am a 4:30pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1441-13",
@@ -77700,7 +77700,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Miercoles 7:30am a 4:30pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3721-25",
@@ -77715,7 +77715,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Martes 8am a 5pm Jueves 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos)."
+      "Comentarios": "90 minutos. Atención presencial.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NO acepta MEDISMART (acepta MediSport para algunos). NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3721-25",
@@ -77730,7 +77730,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Martes 8am a 5pm Jueves 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "45 minutos. Nutrición deportiva.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3721-25",
@@ -77745,7 +77745,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "No Aplica",
       "Horario de Atención": "Martes 8am a 5pm Jueves 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO."
+      "Comentarios": "60 minutos. Atletas de alto rendimiento.PRECIO EN MAIA EL PRECIO DE ZENIT SE CONSULTA POR ESPECILIDAD Y NO POR MEDICO. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "MED2769",
@@ -77865,7 +77865,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Lunes 7:30am a 1pm y Miercoles 9am a 7:30pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "414-10",
@@ -77880,7 +77880,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Lunes 7:30am a 1pm y Miercoles 9am a 7:30pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "572-10",
@@ -77895,7 +77895,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Miercoles 8am a 1:30pm o 2pm a 6pm y Sábado de por medio 7am a 1pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "572-10",
@@ -77910,7 +77910,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Miercoles 8am a 1:30pm o 2pm a 6pm y Sábado de por medio 7am a 1pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "11272",
@@ -78750,7 +78750,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Viernes 8am a 12md",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "414-10",
@@ -78765,7 +78765,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Viernes 8am a 12md",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1776-14",
@@ -78780,7 +78780,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Sábado 8am a 12md de por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "1776-14",
@@ -78795,7 +78795,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Sábado 8am a 12md de por medio",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "ML-01",
@@ -92790,7 +92790,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "Miercoles 9am a 7pm, Sábado (cada 15) 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez"
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "694-10",
@@ -92805,7 +92805,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "Miercoles 9am a 7pm, Sábado (cada 15) 8am a 2pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "12825",
@@ -94410,7 +94410,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "martes y miercoles 5pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3149-22",
@@ -94425,7 +94425,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "martes y miercoles 5pm a 7pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3149-22",
@@ -94440,7 +94440,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "15834",
       "Horario de Atención": "lunes 8ama 1pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez."
+      "Comentarios": "Primera vez 45 min. Pacientes con más de 1 año sin asistir se toma como primera vez. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "3149-22",
@@ -94455,7 +94455,7 @@ var DM_DATA = {
       "Precio MS Efectivo": "13300.56",
       "Horario de Atención": "lunes 8ama  1pm",
       "Tiempo de Consulta": "30",
-      "Comentarios": "Seguimiento 30 min."
+      "Comentarios": "Seguimiento 30 min. NOTA IMPORTANTE: Para todos los agendamientos de Nutrición con CNC, tanto de primera vez como de seguimiento, se debe indicar al paciente que debe presentarse con un ayuno de 2 horas, sin consumir alimentos ni bebidas, incluyendo agua. Esta preparación es necesaria para obtener una medición más precisa al momento de realizar la evaluación con el dispositivo IBOI."
     },
     {
       "Id Medico": "MED13201",
