@@ -12621,13 +12621,13 @@ var DM_DATA = {
       "Precio Regular Tarjeta": "60000",
       "Iva": "2200",
       "Precio Regular Efectivo": "62400",
-      "Precio MS Tarjeta": "13173",
-      "Precio MS Efectivo": "13699.92",
+      "Precio MS Tarjeta": "17980",
+      "Precio MS Efectivo": "18699.20",
       "Forma De Pago": "EFECTIVO | TARJETA",
       "Enfoque De Atención": "Desde 15 años hasta 80 años",
       "Tiempo de Consulta": "30",
       "Tiempo De Espera": "15",
-      "Comentario": "| Acepta el resto de seguros médicos por medio de reembolso | Habla: Español e InglésPrecio MS: 13 173,00HorarioConsulta Gine-Menopausa MS: 24000",
+      "Comentario": "| Acepta el resto de seguros médicos por medio de reembolso | Habla: Español e Inglés. PRECIO DE CONSULTA GINECOLOGICA: PART: ₡60.000  /  MS: ₡17.980,00.CONSULTA GINE-MENOPAUSIA: MS ₡24.000",
       "Seguros_Todos": "Medismart | Palig | ADISSA"
     },
     {
@@ -46510,9 +46510,9 @@ var DM_DATA = {
       "Precio Regular Tarjeta": "60000",
       "Iva": "2400",
       "Precio Regular Efectivo": "62400",
-      "Precio MS Tarjeta": "13173",
-      "Iva2": "526.92",
-      "Precio MS Efectivo": "13699.92",
+      "Precio MS Tarjeta": "17950",
+      "Iva2": "719.20",
+      "Precio MS Efectivo": "18699.20",
       "Horario de Atención": ":Lunes, Miércoles, Jueves y Viernes 9 am a 1 pm, Martes 2 pm a 6 pm",
       "Tiempo de Consulta": "45",
       "Comentarios": ""
@@ -46526,8 +46526,8 @@ var DM_DATA = {
       "Iva": "2720",
       "Precio Regular Efectivo": "70720",
       "Precio MS Tarjeta": "57980",
-      "Iva2": "2319.2000000000003",
-      "Precio MS Efectivo": "60299.2",
+      "Iva2": "2319.20",
+      "Precio MS Efectivo": "60299.20",
       "Horario de Atención": ":Lunes, Miércoles, Jueves y Viernes 9 am a 1 pm, Martes 2 pm a 6 pm",
       "Tiempo de Consulta": "45",
       "Comentarios": ""
@@ -46542,7 +46542,7 @@ var DM_DATA = {
       "Precio Regular Efectivo": "67600",
       "Precio MS Tarjeta": "37980",
       "Iva2": "1519.2",
-      "Precio MS Efectivo": "39499.2",
+      "Precio MS Efectivo": "39499.20",
       "Horario de Atención": ":Lunes, Miércoles, Jueves y Viernes 9 am a 1 pm, Martes 2 pm a 6 pm",
       "Tiempo de Consulta": "45",
       "Comentarios": ""
@@ -46557,7 +46557,7 @@ var DM_DATA = {
       "Precio Regular Efectivo": "67600",
       "Precio MS Tarjeta": "37980",
       "Iva2": "1519.2",
-      "Precio MS Efectivo": "39499.2",
+      "Precio MS Efectivo": "39499.20",
       "Horario de Atención": ":Lunes, Miércoles, Jueves y Viernes 9 am a 1 pm, Martes 2 pm a 6 pm",
       "Tiempo de Consulta": "45",
       "Comentarios": ""
