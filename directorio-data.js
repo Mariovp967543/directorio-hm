@@ -66948,21 +66948,6 @@ var DM_DATA = {
       "Comentarios": "Chequeo Médico General. L a V 1pm a 8pm"
     },
     {
-      "Id Medico": "MED19533",
-      "Especialidad": "Medicina General",
-      "Procedimiento": "Consulta Médico de Empresa",
-      "Sede": "H. Metropolitano Lincoln Plaza",
-      "Precio Regular Tarjeta": "40498.5",
-      "Iva": "1619.94",
-      "Precio Regular Efectivo": "42118.44",
-      "Precio MS Tarjeta": "No Aplica",
-      "Iva2": "No Aplica",
-      "Precio MS Efectivo": "No Aplica",
-      "Horario de Atención": "L a V 1pm a 8pm",
-      "Tiempo de Consulta": "30",
-      "Comentarios": "Atención prioritaria para Medicina de Empresa."
-    },
-    {
       "Id Medico": "MED18391",
       "Especialidad": "Medicina General",
       "Procedimiento": "Consulta Medicina General",
